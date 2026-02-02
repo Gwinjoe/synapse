@@ -93,7 +93,7 @@ const features = [
 ]
 
 function LandingPage() {
-  const [host, setHost] = useState('localhost:3000')
+  const [host, setHost] = useState('')
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -170,7 +170,7 @@ function LandingPage() {
                   <div className="h-3 w-3 rounded-full bg-green-500/80" />
                 </div>
                 <div className="ml-4 flex-1 rounded-md bg-muted/50 px-3 py-1 text-xs text-muted-foreground">
-                  {host}/dashboard/items
+                  { host && `${host}/dashboard/items`}
                 </div>
               </div>
               {/* Fake app content */}
