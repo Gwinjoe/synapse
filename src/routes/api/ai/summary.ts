@@ -26,11 +26,10 @@ export const Route = createFileRoute('/api/ai/summary')({
 
         // stream summary
         const result = streamText({
-          model: openrouter.chat(
-            'cognitivecomputations/dolphin-mistral-24b-venice-edition:free',
-          ),
+          model: openrouter.chat('deepseek/deepseek-r1-0528:free'),
           system: `You are a helpful assistant that creates concise, informative summaries of web content.
 Your summaries should:
+- Include a Heading and or subheadings
 - Be 2-3 paragraphs long
 - Capture the main points and key takeaways
 - Be written in a clear, professional tone`,
